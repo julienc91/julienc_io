@@ -22,9 +22,9 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@astrojs/react": "^7.1.9",
-    "@astrojs/sitemap": "^3.7.5",
+    "@astrojs/sitemap": "^3.7.6",
     "@playwright/test": "^1.65.1",
-    "astro": "^7.4.12",
+    "astro": "^7.4.13",
     "prettier": "^3.10.1",
     "typescript": "^6.0.3"
   },
